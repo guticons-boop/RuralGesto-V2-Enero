@@ -49,25 +49,25 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-40">
             <script>
                 const apps = [
-                    { n: 'Admin & Tax', i: 'line-chart', c: 'blue', d: 'Contabilidad simplificada para tus alojamientos y preparación de impuestos trimestrales.' },
-                    { n: 'Base de Datos', i: 'database', c: 'amber', d: 'Gestión centralizada de perfiles de huéspedes, preferencias e histórico de estancias.' },
-                    { n: 'Agenda Global', i: 'calendar', c: 'purple', d: 'Sincronización automática de calendarios iCal para evitar el molesto overbooking.' },
-                    { n: 'Motor Reservas', i: 'globe', c: 'emerald', d: 'Recibe reservas directas desde tu propia web sin pagar comisiones a plataformas externas.' },
-                    { n: 'Check-in OCR', i: 'scan', c: 'indigo', d: 'Escaneado rápido de documentos de identidad y envío automático de partes a las autoridades.' },
-                    { n: 'Limpieza & Staff', i: 'sparkles', c: 'rose', d: 'Organiza los turnos de limpieza y gestiona avisos de mantenimiento en tiempo real.' },
-                    { n: 'Tu Web Pro', i: 'layout', c: 'cyan', d: 'Crea y edita tu página web profesional con un diseño moderno adaptado a móviles.' },
-                    { n: 'Marketing', i: 'megaphone', c: 'orange', d: 'Herramientas de fidelización para que tus clientes vuelvan a reservar directamente contigo.' },
-                    { n: 'Experiencias', i: 'map', c: 'lime', d: 'Aumenta tus ingresos ofreciendo servicios extra, actividades y productos locales.' }
+                    { n: 'Admin & Tax', i: 'line-chart', c: 'blue', d: 'Contabilidad simplificada para tus alojamientos y preparación de impuestos trimestrales.', href: 'tax/index.html' },
+                    { n: 'Base de Datos', i: 'database', c: 'amber', d: 'Gestión centralizada de perfiles de huéspedes, preferencias e histórico de estancias.', href: 'clients/index.html' },
+                    { n: 'Agenda Global', i: 'calendar', c: 'purple', d: 'Sincronización automática de calendarios iCal para evitar el molesto overbooking.', href: 'calendar/index.html' },
+                    { n: 'Motor Reservas', i: 'globe', c: 'emerald', d: 'Recibe reservas directas desde tu propia web sin pagar comisiones a plataformas externas.', href: '#' },
+                    { n: 'Check-in OCR', i: 'scan', c: 'indigo', d: 'Escaneado rápido de documentos de identidad y envío automático de partes a las autoridades.', href: 'checkin/index.html' },
+                    { n: 'Limpieza & Staff', i: 'sparkles', c: 'rose', d: 'Organiza los turnos de limpieza y gestiona avisos de mantenimiento en tiempo real.', href: 'limpieza/index.html' },
+                    { n: 'Tu Web Pro', i: 'layout', c: 'cyan', d: 'Crea y edita tu página web profesional con un diseño moderno adaptado a móviles.', href: '#' },
+                    { n: 'Marketing', i: 'megaphone', c: 'orange', d: 'Herramientas de fidelización para que tus clientes vuelvan a reservar directamente contigo.', href: 'marketing/index.html' },
+                    { n: 'Experiencias', i: 'map', c: 'lime', d: 'Aumenta tus ingresos ofreciendo servicios extra, actividades y productos locales.', href: '#' }
                 ];
                 document.write(apps.map(app => `
-                    <div class="app-card bg-white p-12 rounded-[50px] group cursor-pointer shadow-sm">
+                    <a href="${app.href || '#'}" class="app-card bg-white p-12 rounded-[50px] group cursor-pointer shadow-sm">
                         <div class="w-16 h-16 bg-${app.c}-50 text-${app.c}-500 rounded-3xl flex items-center justify-center mb-8 mx-auto group-hover:scale-110 transition-all shadow-inner">
                             <i data-lucide="${app.i}" class="w-8 h-8"></i>
                         </div>
                         <h4 class="serif text-3xl italic mb-4 text-rose-950">${app.n}</h4>
                         <p class="text-[13px] text-slate-400 mb-8 leading-relaxed px-4">${app.d}</p>
-                        <span class="mt-auto px-6 py-2 border border-slate-100 rounded-full text-[9px] font-black uppercase tracking-widest group-hover:bg-rose-950 group-hover:text-white transition-all italic">Saber más →</span>
-                    </div>
+                        <span class="mt-auto px-6 py-2 border border-slate-100 rounded-full text-[9px] font-black uppercase tracking-widest group-hover:bg-rose-950 group-hover:text-white transition-all italic">Acceder →</span>
+                    </a>
                 `).join(''));
             </script>
         </div>

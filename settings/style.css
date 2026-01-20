@@ -1,0 +1,27 @@
+fieldset {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 0;
+}
+
+legend {
+  font-family: 'DM Serif Display', serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #be123c;
+  padding: 0 12px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+form-input {
+  display: block; /* Ensures the component takes up the full width */
+  margin-bottom: 16px; /* Adds some space between form fields */
+}
+
+#property-names-container form-input {
+  margin-bottom: 16px;
+}
